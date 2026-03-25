@@ -1,8 +1,12 @@
 {
   "name": "claude-code-book-chapter8",
   "version": "0.1.0",
-  "description": "Claude Code book - Chapter 8 template",
+  "description": "TaskCLI - Git-integrated task management CLI tool",
   "type": "module",
+  "main": "dist/cli/index.js",
+  "bin": {
+    "task": "dist/cli/index.js"
+  },
   "scripts": {
     "prepare": "husky",
     "build": "tsc",
@@ -16,9 +20,11 @@
     "test:ui": "vitest --ui"
   },
   "keywords": [
-    "spec-driven-development",
-    "claude-code",
-    "template"
+    "task-management",
+    "cli",
+    "git",
+    "productivity",
+    "typescript"
   ],
   "author": "",
   "license": "MIT",
@@ -40,5 +46,11 @@
       "eslint --fix",
       "prettier --write"
     ]
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "cli-table3": "^0.6.5",
+    "commander": "^11.1.0",
+    "simple-git": "^3.33.0"
   }
 }

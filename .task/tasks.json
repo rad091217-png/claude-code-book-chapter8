@@ -1,0 +1,69 @@
+[
+  {
+    "id": 1,
+    "title": "テスト用タスク",
+    "status": "completed",
+    "createdAt": "2026-03-25T01:35:05.059Z",
+    "updatedAt": "2026-03-25T01:36:44.220Z",
+    "statusHistory": [
+      {
+        "from": "open",
+        "to": "in_progress",
+        "changedAt": "2026-03-25T01:36:02.973Z"
+      },
+      {
+        "from": "in_progress",
+        "to": "completed",
+        "changedAt": "2026-03-25T01:36:44.220Z"
+      }
+    ],
+    "branchName": "feature/task-1-no-title"
+  },
+  {
+    "id": 2,
+    "title": "Git環境なしテスト",
+    "status": "in_progress",
+    "createdAt": "2026-03-25T01:36:25.215Z",
+    "updatedAt": "2026-03-25T01:36:28.659Z",
+    "statusHistory": [
+      {
+        "from": "open",
+        "to": "in_progress",
+        "changedAt": "2026-03-25T01:36:28.659Z"
+      }
+    ],
+    "branchName": "feature/task-2-git"
+  },
+  {
+    "id": 3,
+    "title": "警告テスト用タスク",
+    "status": "open",
+    "createdAt": "2026-03-25T01:36:47.965Z",
+    "updatedAt": "2026-03-25T01:36:47.965Z",
+    "statusHistory": []
+  },
+  {
+    "id": 4,
+    "title": "テスト用タスク",
+    "status": "open",
+    "createdAt": "2026-03-25T01:38:08.014Z",
+    "updatedAt": "2026-03-25T01:38:08.014Z",
+    "statusHistory": []
+  },
+  {
+    "id": 5,
+    "title": "TaskCLI P1機能の実装",
+    "description": "GitHub Issues連携・検索・優先度管理を実装する",
+    "status": "in_progress",
+    "createdAt": "2026-03-25T01:54:14.616Z",
+    "updatedAt": "2026-03-25T01:54:21.778Z",
+    "statusHistory": [
+      {
+        "from": "open",
+        "to": "in_progress",
+        "changedAt": "2026-03-25T01:54:21.778Z"
+      }
+    ],
+    "branchName": "feature/task-5-taskcli-p1"
+  }
+]
